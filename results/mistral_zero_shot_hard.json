@@ -1,0 +1,233 @@
+[
+    {
+        "custom_id":"PAPER__3536",
+        "question":"1. Il sistema bancario ombra è un tipo di sistema bancario che non crea debiti insensibili alle informazioni. 2. Tra le cause principali del panico del 2007 vi è stata la creazione di un sistema bancario ombra, emerso a causa dell'aumento della concorrenza e della diminuzione della regolamentazione nel settore finanziario. 3. Il panico bancario si verifica quando i debiti insensibili alle informazioni diventano sensibili alle informazioni a causa di uno shock, con conseguente perdita di fiducia nella loro sicurezza. \n4. L'attuale panico bancario, iniziato nel 2007, è classificato come panico all'ingrosso piuttosto che al dettaglio. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"C",
+        "prediction":"B",
+        "raw_responses":"B) 3, 4"
+    },
+    {
+        "custom_id":"PAPER__2502",
+        "question":"1. La misura ∆CoVaR rileva la variazione del valore a rischio del sistema finanziario in risposta alle difficoltà di un determinato istituto finanziario rispetto alla sua condizione media. 2. La misura forward-∆CoVaR è concepita per riflettere l'accumulo di rischio sistemico, che si verifica tipicamente durante periodi tranquilli con bassa volatilità dei prezzi degli attivi. \n3. Le misure contemporanee del rischio sistemico, come il ∆CoVaR, sono indicatori affidabili durante i periodi di bassa volatilità e non richiedono correzioni per i rischi di accumulo nei mercati in espansione. \n4. Il ∆CoVaR forward può utilizzare caratteristiche istituzionali ritardate per prevedere efficacemente i rischi sistemici futuri, rendendolo uno strumento utile per le autorità di regolamentazione. 5. Tutti gli istituti finanziari devono essere regolamentati esclusivamente sulla base delle loro misure di rischio individuali per garantire la stabilità del sistema finanziario. Quali di queste affermazioni sono VERE?",
+        "correct_answer":"D",
+        "prediction":"B",
+        "raw_responses":"B) 2, 5"
+    },
+    {
+        "custom_id":"FINANCIALS__5048",
+        "question":"Quale percentuale del reddito al netto delle voci finanziarie nel 2024 è attribuibile ai servizi finanziari?\n\n## TABELLA ### CONTO ECONOMICO CONSOLIDATO (M MILIONI DI CORONE SVEDESI) | Nota | Attività industriali 2024 | Attività industriali 2023 | Servizi finanziari 2024 | Servizi finanziari 2023 | Eliminazioni 2024 | Eliminazioni 2023 | Gruppo Volvo 2024 | Gruppo Volvo 2023 |\n|------|-----------------------------|-----------------------------|-------------------------|-------------------------|-------------------|-------------------|------------------|------------------|\n| Vendite nette | 7 | 504.875 | 533.269 | 26.982 | 24.012 | -5.140 | -5.030 | 526.816 | 552.252 |\n| Costo delle vendite | 6,7 | -369.672 | -391.576 | -18.606 | -16.385 | 5.512 | 5.547 | -382.767 | -402.414 |\n| **Reddito lordo** | | 135.203 | 141.693 | 8.375 | 7.627 | 371 | 517 | 144.049 | 149.838 | | Spese di ricerca e sviluppo | | -30.957 | -26.645 | – | – | – | – | -30.957 | -26.645 | | Spese di vendita | | -31.245 | -30.380 | -3.443 | -3.295 | – | – | -34.688 | -33.675 |\n| Spese amministrative | | -7.784 | -7.342 | -17 | -14 | – | – | -7.801 | -7.356 | | Altri proventi e oneri operativi | | -971 | -11.687 | -873 | -594 | – | – | -1.844 | -12.280 | | Proventi\/oneri da partecipazioni in joint venture e società collegate | 5,6 | -2.166 | -2.568 | – | – | – | – | -2.166 | -2.568 | | Proventi\/oneri da altre partecipazioni | | 18 | -9 | -5 | – | – | – | 18 | -14 | | **Utile operativo** | | 62.198 | 63.063 | 4.042 | 3.719 | 371 | 519 | 66.611 | 67.301 |\n| Interessi attivi e crediti simili | | 3.060 | 3.207 | – | 1 | -371 | -518 | 2.688 | 2.690 | | Interessi passivi e oneri simili | | -1.592 | -1.685 | – | – | – | – | -1.592 | -1.684 | | Altri proventi e oneri finanziari | 9 | -497 | -1.581 | – | – | – | – | -497 | -1.581 |\n| **Risultato finanziario** | | 63.168 | 63.005 | 4.042 | 3.720 | – | 2 | 67.210 | 66.726 | | Imposte sul reddito | 10 | -15.542 | -15.770 | -1.092 | -1.024 | – | – | -16.634 | -16.794 | | **Utile del periodo** | | 47.626 | 47.235 | 2.949 | 2.695 | – | 2 | 50.576 | 49.932 |\n| * Attribuibile a: | | | | | | | | | | – Proprietari di AB Volvo | | | | | | | 50.389 | 49.825 | | – Interessi di minoranza | | | | | | | 186 | 107 |\n| Utile base per azione, SEK | 19 | 24,78 | 24,50 | | Utile diluito per azione, SEK | 19 | 24,78 | 24,50 | --- ### ALTRI RICAVI COMPLESSIVI (SEK M) | Nota | 2024 | 2023 |\n|------|------|------| | Utile del periodo | 50.576 | 49.932 | | **Voci che non saranno riclassificate nel conto economico:** | | | | Rivalutazioni dei piani pensionistici a benefici definiti | 20 -870 | -2.400 |\n| Rivalutazioni delle partecipazioni azionarie al fair value | 19 13 | 15 | | **Voci che potrebbero essere successivamente riclassificate nel conto economico:** | | | | Variazioni dei tassi di cambio nella conversione delle operazioni estere | 2.898 | -2.905 |\n| Quota di altre componenti di conto economico complessivo relative a joint venture e società collegate | 954 | -678 | | Variazioni accumulate dei tassi di cambio stornate a conto economico | -423 | -318 | | **Altre componenti di conto economico complessivo del periodo, al netto delle imposte sul reddito** | 2.572 | -6.285 |\n| **Totale ricavi complessivi del periodo** | 53.147 | 43.647 | | * Attribuibile a: | | | | – Proprietari di AB Volvo | 52.755 | 43.731 | | – Interessi di minoranza | 393 | -84 |",
+        "correct_answer":"B",
+        "prediction":"D",
+        "raw_responses":"D) 50.576"
+    },
+    {
+        "custom_id":"PAPER__3059",
+        "question":"Quali sono le potenziali conseguenze del passaggio da sistemi finanziari incentrati sulle banche a una struttura più orientata al mercato per quanto riguarda la gestione del rischio?",
+        "correct_answer":"C",
+        "prediction":"C",
+        "raw_responses":"C) Maggiore esposizione ai rischi di coda che potrebbero"
+    },
+    {
+        "custom_id":"PAPER__2680",
+        "question":"Quale dei seguenti fattori contribuisce in modo significativo al rischio sistemico di un'impresa finanziaria, come definito nelle misurazioni del rischio sistemico?",
+        "correct_answer":"B",
+        "prediction":"B",
+        "raw_responses":"B) Il grado di allineamento dei movimenti congiunti del capitale"
+    },
+    {
+        "custom_id":"PAPER__2681",
+        "question":"Quale misura valuta il capitale di cui una società finanziaria dovrebbe aver bisogno in caso di crisi finanziaria?",
+        "correct_answer":"D",
+        "prediction":"C",
+        "raw_responses":"C) Rischio di carenza di capitale (CSR)"
+    },
+    {
+        "custom_id":"FINANCIALS__4265",
+        "question":"In che modo gli utili attuariali hanno influito sul patrimonio netto nel corso del 2018? ## TABELLA # Prospetto combinato delle variazioni del patrimonio netto **Per gli esercizi chiusi al 31 dicembre 2019 e al 31 dicembre 2018** *(Valuta: lira turca (TL), salvo diversa indicazione)* --- ## Categorie di patrimonio netto:\n\n- **Capitale sociale** - **Altre componenti di conto economico complessivo (perdite) da riclassificare nel conto economico** - Differenze di conversione valutaria - **Altre componenti di conto economico complessivo (perdite) non riclassificabili nel conto economico** - Utili\/(perdite) attuariali sui piani pensionistici - **Utili portati a nuovo**\n  - Riserve legali - Utili portati a nuovo \/ (Perdite accumulate) - Utile netto dell'esercizio --- ### Saldo al 1° gennaio 2019 | Componente | Importo (TL) | |------------------------------------------|----------------| | Capitale sociale | 6.300.800 | | Differenze di conversione valutaria | 10.191.624 | | Utili\/(perdite) attuariali su piani pensionistici | (489.602) | | Riserve legali | 21.254.006 | | Utili portati a nuovo \/ (Perdite accumulate) | 26.923.163 | | Utile netto dell'esercizio | 15.722.235 |\n| **Totale** | **79.902.226** | --- ### Variazioni nel corso del 2019 - **Trasferimento**: - Utili portati a nuovo aumentati di 15.722.235 - Utile netto riclassificato come utili portati a nuovo\n\n- **Totale reddito complessivo**: - Utile netto dell'esercizio: 24.719.731 - Altri redditi complessivi: - Conversione valuta estera: (7.101.954) - Perdita attuariale su pensioni: (410.985)\n\n--- ### Saldo al 31 dicembre 2019 | Componente | Importo (TL) | |------------------------------------------|----------------|\n| Capitale sociale | 6.300.800 | | Differenze di conversione valutaria | 3.089.670 | | Utili\/(perdite) attuariali sui piani pensionistici | (900.587) | | Riserve legali | 21.254.006 |\n| Utili portati a nuovo\/(Perdite accumulate) | 42.645.398 | | Utile netto dell'esercizio | 24.719.731 | | **Totale** | **97.109.018** | ---\n\n### Saldo al 1° gennaio 2018 (dichiarato) | Componente | Importo (TL) | |------------------------------------------|----------------|\n| Capitale sociale | 6.300.800 | | Differenze di conversione valutaria | 5.866.398 | | Utili\/(perdite) attuariali sui piani pensionistici | (733.804) | | Riserve legali | 21.036.857 |\n| Utili portati a nuovo\/(Perdite accumulate) | 10.384.011 | | Utile netto dell'esercizio | 17.184.033 | | **Totale** | **60.038.295** | --- ### Effetto delle modifiche all'IFRS 9\n\n- Rettifica degli utili portati a nuovo: (427.732) ### Saldo al 1° gennaio 2018 (rideterminato) | Componente | Importo (TL) | |------------------------------------------|----------------| | Capitale sociale | 6.300.800 | | Differenze di conversione valutaria | 5.866.398 | | Utili\/(perdite) attuariali sui piani pensionistici | (733.804) |\n| Riserve legali | 21.036.857 | | Utili portati a nuovo\/(Perdite accumulate) | 9.956.279 | | Utile netto dell'esercizio | 17.184.033 | | **Totale** | **59.610.563** |\n\n--- ### Variazioni nel corso del 2018 - **Trasferimento**: - Aumento delle riserve legali: 217.149 - Aumento degli utili non distribuiti: 16.966.884 - Utile netto riclassificato: (17.184.033)\n\n- **Totale reddito complessivo**: - Utile netto dell'esercizio: 15.722.235 - Altri redditi complessivi: - Conversione valuta estera: 4.325.226 - Utile attuariale su pensioni: 244.202\n\n--- ### Saldo al 31 dicembre 2018 | Componente | Importo (TL) | |------------------------------------------|----------------|\n| Capitale sociale | 6.300.800 | | Differenze di conversione valutaria | 10.191.624 | | Utili\/(perdite) attuariali su piani pensionistici | (489.602) |\n| Riserve legali | 21.254.006 | | Utili portati a nuovo\/(Perdite accumulate) | 26.923.163 | | Utile netto dell'esercizio | 15.722.235 | | **Totale** | **79.902.226** |",
+        "correct_answer":"C",
+        "prediction":"B",
+        "raw_responses":"B) Diminuzione di 733.804 TL"
+    },
+    {
+        "custom_id":"PAPER__2435",
+        "question":"1. Una soluzione fiscale per l'inquinamento può portare a condizioni non ottimali se non affronta adeguatamente i costi di tutte le parti interessate. 2. Il problema del costo sociale riguarda esclusivamente l'identificazione di chi debba essere ritenuto responsabile dei danni causati da attività dannose. 3. Quando il proprietario di una fabbrica non è responsabile dei danni causati dal fumo, ciò incentiva una maggiore internalizzazione dei costi sociali. \n4. Imporre alle aziende la responsabilità per i danni causati a terzi porterà sempre a una migliore allocazione delle risorse nella società. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"C",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"PAPER__2840",
+        "question":"Quale delle seguenti affermazioni riflette più accuratamente il rapporto tra i costi di agenzia e la struttura proprietaria di un'azienda?",
+        "correct_answer":"A",
+        "prediction":"C",
+        "raw_responses":"C) L'aumento dei livelli di partecipazione azionaria esterna"
+    },
+    {
+        "custom_id":"PAPER__2554",
+        "question":"1. I paesi con tassi di mortalità dei coloni europei più elevati tendono ad avere istituzioni migliori oggi. 2. Il documento sostiene che le istituzioni estrattive sono rimaste nelle ex colonie molto tempo dopo l'indipendenza. 3. I tassi di mortalità dei coloni possono essere considerati un fattore determinante significativo per l'andamento economico odierno dei rispettivi paesi. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"C",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"PAPER__2700",
+        "question":"Quale delle seguenti affermazioni riflette accuratamente una conclusione delle teorie di valutazione degli asset adeguate alla liquidità?",
+        "correct_answer":"D",
+        "prediction":"A",
+        "raw_responses":"A) Una maggiore covarianza del rendimento di un titolo con i rendimenti"
+    },
+    {
+        "custom_id":"FINANCIALS__5099",
+        "question":"Qual è stata la variazione delle disponibilità liquide e dei mezzi equivalenti per il Gruppo Volvo nel 2024, escluse le variazioni dei tassi di cambio? ## TABELLA ### RENDICONTO FINANZIARIO CONSOLIDATO (Mليон SEK)\n\n| Nota | Attività industriali 2024 | Attività industriali 2023 | Servizi finanziari 2024 | Servizi finanziari 2023 | Eliminazioni 2024 | Eliminazioni 2023 | Volvo Group 2024 | Volvo Group 2023 | |------|-----------------------------|-----------------------------|-------------------------|-------------------------|-------------------|-------------------|------------------|------------------| | **Attività operative** | | | | | | | | |\n| Utile operativo | 62.198 | 63.063 | 4.042 | 3.719 | 371 | 519 | 66.611 | 67.301 | | Ammortamento attività immateriali | 12 4.113 | 3.050 | 41 | 27 | – | – | 4.153 | 3.078 | | Ammortamento attività materiali | 13 9.168 | 8.681 | 26 | 22 | – | – | 9.187 | 8.703 |\n| Ammortamento veicoli in leasing | 13 4.105 | 4.442 | 5.103 | 5.005 | – | – | 9.208 | 9.446 | | Altre voci non monetarie | 29 1.667 | 12.655 | 1.090 | 1.187 | – | – | 2.757 | 13.842 | | **Variazione totale del capitale circolante di cui** | -2.405 | -10.240 | -25.652 | -50.423 | -241 | -369 | -28.298 | -61.032 |\n| Variazione dei crediti commerciali | 9.333 | 627 | 76 | -418 | – | – | 4.009 | 209 | | Variazione dei crediti per finanziamenti a clienti | 121 | 98 | -19.352 | -44.381 | -136 | -407 | -19.367 | -44.690 | | Variazione del magazzino | 2.570 | -6.733 | -358 | -701 | – | – | 2.212 | -7.434 |\n| Variazione dei debiti commerciali | -6.564 | -4.848 | -215 | 126 | – | – | -6.778 | -4.722 | | Variazione dei veicoli in leasing operativo e delle attività per soluzioni di servizio¹ | -857 | -1.216 | -5.143 | -5.326 | 61 | 9 | -5.939 | -6.542 | | Altre variazioni del capitale circolante | -1.609 | 1.833 | -660 | 277 | -166 | 37 | -2.435 | 2.147 |\n| Dividendi ricevuti da joint venture e società collegate | 168 | 110 | – | – | – | – | 168 | 110 | | Interessi e proventi simili ricevuti | 3.122 | 3.147 | – | – | -371 | -518 | 2.750 | 2.629 |\n| Interessi e proventi assimilati pagati | -1.258 | -1.710 | – | – | 14 | 35 | -1.244 | -1.675 | | Altre voci finanziarie | -410 | -200 | – | – | – | – | -410 | -200 |\n| Imposte sul reddito pagate | -17.319 | -19.570 | -1.120 | -1.238 | – | – | -18.439 | -20.807 | | **Flusso di cassa da attività operative** | 63.141 | 63.430 | -16.471 | -41.701 | -226 | -334 | 46.444 | 21.396 | | **Attività di investimento** | | | | | | | | | | Investimenti in attività immateriali | -4.416 | -5.207 | -77 | -71 | – | – | -4.493 | -5.278 | | Investimenti in attività materiali | -13.889 | -13.091 | -3 | -29 | – | – | -13.892 | -13.120 |\n| Cessioni di attività immateriali\/materiali | 460 | 689 | 21 | 4 | – | – | 481 | 693 | | **Flusso di cassa dopo investimenti netti** | 45.295 | 45.821 | -16.529 | -41.796 | -226 | -334 | 28.540 | 3.691 | | Investimenti in azioni | 5 – | – | -3.006 | -77 | – | – | -3.006 | -77 | | Cessione di azioni | 5 – | – | 16 | 323 | – | – | 16 | 323 | | Attività acquisite | 3 – | – | – | – | – | – | – | – | | Attività cedute | 3 – | – | 2.371 | -2.268 | – | – | 2.371 | -2.268 |\n| Crediti fruttiferi, inclusi titoli negoziabili | – | – | -709 | -280 | – | – | -709 | -280 | | **Flusso di cassa dopo investimenti netti** | 22.306 | -169 | | | | | | | | **Attività di finanziamento** | | | | | | | | |\n| Nuovi prestiti | 29 – | – | 342.066 | 241.958 | – | – | 342.066 | 241.958 | | Rimborso di prestiti | 29 – | – | -327.245 | -211.157 | – | – | -327.245 | -211.157 | | Dividendi ai proprietari di AB Volvo | 19 – | – | -36.602 | -28.468 | – | – | -36.602 | -28.468 |\n| Dividendi a partecipazioni di minoranza | – | – | -16 | -457 | – | – | -16 | -457 | | Altro | – | – | -74 | -55 | – | – | -74 | -55 |\n| **Variazione delle disponibilità liquide e mezzi equivalenti, escluse le variazioni dei tassi di cambio** | | | | | | | 435 | 1.651 | | Effetto delle variazioni dei tassi di cambio sulle disponibilità liquide e mezzi equivalenti | | | | | | | 1.410 | -2.211 |\n| **Variazione delle disponibilità liquide e mezzi equivalenti** | | | | | | | 1.845 | -560 | | **Disponibilità liquide e mezzi equivalenti all'inizio del periodo** | 18 | | | | | | 83.326 | 83.886 |\n| **Disponibilità liquide e mezzi equivalenti, fine periodo** | 18 | | | | | | 85.171 | 83.326 | ¹ A partire dal 2024, la variazione dei veicoli in leasing operativo e delle attività per soluzioni di servizio è presentata separatamente nel rendiconto finanziario. Il dato comparativo per il 2023 è stato riesposto.",
+        "correct_answer":"A",
+        "prediction":"N\/A",
+        "raw_responses":".602 | -28.468 |\n| Prestiti per finan"
+    },
+    {
+        "custom_id":"PAPER__3032",
+        "question":"Quale affermazione descrive meglio l'impatto dei tassi di mortalità europei sul tipo di istituzioni istituite nelle colonie durante il periodo coloniale?",
+        "correct_answer":"C",
+        "prediction":"A",
+        "raw_responses":"A) Gli alti tassi di mortalità spinsero gli europei a"
+    },
+    {
+        "custom_id":"FINANCIALS__4564",
+        "question":"Considerando i piani a benefici definiti, qual è stato l'impatto netto della rimisurazione al netto delle imposte al 31 marzo 2025? ## TABELLA **PROPOSTO CONSOLIDATO INTERMEDIO DELLE ALTRE COMPONENTI DEL RISULTATO COMPLESSIVO PER IL TRIMESTRE CHIUSO AL 31 MARZO** (Migliaia di TL)\n\n| Note | 31 marzo 2025 (rivisto) | 31 marzo 2024 (rivisto) | |-------|---------------------------|---------------------------|\n| **UTILE (PERDITA)** | **570.947** | **4.135.915** | | **Altre componenti di conto economico complessivo** | | | | **Altre componenti di conto economico complessivo che non saranno riclassificate nell'utile o nella perdita** | (22.618) | (64.783) |\n| Utili (perdite) da rimisurazione dei piani a benefici definiti | (17.823) | (82.784) | | Quota di altri utili complessivi di società collegate e joint venture contabilizzate con il metodo del patrimonio netto che non saranno riclassificati nell'utile o nella perdita | (9.198) | (2.375) |\n| *Utili\/(perdite) da rimisurazione dei piani a benefici definiti degli investimenti valutati con il metodo del patrimonio netto* | (9.198) | (2.375) | | Imposte relative alle componenti delle altre componenti di conto economico complessivo che non saranno riclassificate a conto economico | 4.403 | 20.376 |\n| *Effetto fiscale sulle plusvalenze\/(minusvalenze) da rimisurazione dei piani a benefici definiti* | 21 | 4.403 | 20.376 | | **Altre componenti di conto economico complessivo che saranno riclassificate a conto economico** | 51.765 | 30.080 |\n| Quota di altri utili complessivi di società collegate e joint venture contabilizzati con il metodo del patrimonio netto che saranno riclassificati a conto economico | 51.765 | 30.080 | | *Altri utili\/(perdite) di altri utili complessivi di società collegate e joint venture contabilizzati con il metodo del patrimonio netto che saranno riclassificati a conto economico* | 51.765 | 30.080 |\n| **ALTRO REDDITO COMPLESSIVO (PERDITA)** | **29.147** | **(34.703)** | | **TOTALE REDDITO COMPLESSIVO** | **600.094** | **4.101.212** |\n| **Totale reddito complessivo attribuibile a:** | | | | Interessi di minoranza | (5.850) | 25.053 | | Proprietari della capogruppo | 605.944 | 4.076.159 |",
+        "correct_answer":"A",
+        "prediction":"B",
+        "raw_responses":"B) +4.403 mila TL"
+    },
+    {
+        "custom_id":"PAPER__3035",
+        "question":"Quale dei seguenti fattori è più direttamente collegato alla creazione di diversi tipi di istituzioni nei paesi colonizzati?",
+        "correct_answer":"B",
+        "prediction":"C",
+        "raw_responses":"C) Il livello di presenza militare stabilito dai colonizzatori."
+    },
+    {
+        "custom_id":"PAPER__3224",
+        "question":"Qual è la causa principale della fragilità dell'equilibrio associato ai contratti di deposito a vista, che comporta il rischio di corse agli sportelli bancari?",
+        "correct_answer":"D",
+        "prediction":"D",
+        "raw_responses":"D) L'affidamento su un vincolo di servizio sequenziale che rende"
+    },
+    {
+        "custom_id":"PAPER__2488",
+        "question":"1. La prima componente principale estratta dall'analisi delle componenti principali può spiegare completamente le variazioni dei rendimenti degli asset tra le diverse classi di asset. \n2. L'introduzione di fattori comuni congiunti porta a una diminuzione degli indici di Sharpe delle strategie pure-alpha su tutta la linea. 3. Nell'analisi viene identificata una struttura comune dei fattori di rischio nelle tre classi di attività. 4. Il primo fattore latente congiunto PCA regressivo è significativamente correlato con diversi fattori di prezzo osservabili. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"D",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"PAPER__2962",
+        "question":"Quale delle seguenti affermazioni caratterizza meglio la relazione tra la pendenza della struttura temporale dei credit default swap (CDS) e i rendimenti azionari?",
+        "correct_answer":"C",
+        "prediction":"C",
+        "raw_responses":"C) Una pendenza CDS ridotta è associata a fondamentali migliori"
+    },
+    {
+        "custom_id":"PAPER__2690",
+        "question":"Quale delle seguenti affermazioni riflette accuratamente la relazione tra rischio di liquidità e valutazione degli asset, come proposto nel modello di valutazione degli asset finanziari (CAPM) corretto per la liquidità?",
+        "correct_answer":"C",
+        "prediction":"D",
+        "raw_responses":"D) La sensibilità dei rendimenti di un titolo alla liquidità di mercato non"
+    },
+    {
+        "custom_id":"BOOKS__1711",
+        "question":"1. Il modello circolare suggerisce che le imprese saranno più competitive quando saranno più distanti l'una dall'altra sul cerchio. 2. Il numero socialmente efficiente di imprese nel modello di Hotelling è pari alla metà del numero di imprese che entrano con libero accesso. 3. Nel modello circolare di Hotelling, un ulteriore ingresso può portare a profitti negativi per le imprese coinvolte. \n4. Nel modello circolare, le aziende sono posizionate in modo uniforme attorno a un cerchio con circonferenza pari a 1. 5. Il prezzo di equilibrio di Nash nel modello di Hotelling è pari al costo marginale di produzione. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"C",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"PAPER__3202",
+        "question":"Cosa caratterizza il panico bancario nei sistemi finanziari moderni rispetto ai panici bancari storici?",
+        "correct_answer":"C",
+        "prediction":"C",
+        "raw_responses":"C) I moderni panici bancari possono verificarsi senza che i"
+    },
+    {
+        "custom_id":"PAPER__2780",
+        "question":"Nella ricerca sull'inferenza causale che utilizza tecniche di apprendimento automatico, qual è il vantaggio principale di un approccio di stima \"onesto\" rispetto ai metodi adattivi convenzionali?",
+        "correct_answer":"C",
+        "prediction":"C",
+        "raw_responses":"C) Consente intervalli di confidenza validi con campioni indipend"
+    },
+    {
+        "custom_id":"FINANCIALS__3605",
+        "question":"Valutare se l'aumento dell'utile operativo dei dati consolidati nel terzo trimestre 2020 è proporzionale all'aumento del fatturato netto dai dati della casa madre a quelli consolidati per lo stesso trimestre. ## TABELLA # CONTO ECONOMICO (PERDITA) --- ## ATTIVITÀ CONTINUATIVE\n\n| Descrizione | Nota | Capogruppo (luglio-settembre 2020) | Capogruppo (gennaio-settembre 2020) | Capogruppo (gennaio-settembre 2019) | Consolidato (luglio-settembre 2020) | Consolidato (gennaio-settembre 2020) | Consolidato (gennaio-settembre 2019) |\n|---------------------------------------------|------|-------------------------------|-------------------------------|-------------------------------|------------------------------|------------------------------|------------------------------|\n| **Vendite nette** | 26 | 8.204.499 | 22.716.953 | 20.725.547 | 9.942.591 | 27.995.582 | 24.145.526 |\n| **Costo del venduto (-)** | | (6.621.317) | (18.633.112) | (16.631.063) | (7.598.133) | (21.419.255) | (18.452.435) |\n\n**UTILE LORDO**: - Capogruppo: **1.583.182** (3° trimestre) | **4.083.841** (9 mesi) - Consolidato: **2.344.458** (3° trimestre) | **6.576.327** (9 mesi)\n\n--- ## RICAVI (SPESE) OPERATIVI | Descrizione | Nota | Capogruppo (luglio-settembre) | Capogruppo (gennaio-settembre) | Consolidato (luglio-settembre) | Consolidato (gennaio-settembre) | |---------------------------------------------|------|------------------|------------------|--------------------------|--------------------------|\n| Spese di vendita | 29 | (1.059.722) | (3.150.070) | (1.366.469) | (4.011.692) |\n| Spese generali e amministrative | 29 | (779.960) | (2.388.904) | (1.217.346) | (3.550.373) |\n| Perdita di valore su crediti commerciali | 6 | 2.228 | 6.850 | (3.371) | (15.126) |\n| Altri proventi (oneri) operativi, netti | 7 | 1.535.894 | 8.262.641 | 2.344.888 | 10.335.624 |\n\n**UTILE OPERATIVO**: - Capogruppo: **1.281.622** (3° trimestre) | **6.813.358** (9 mesi) - Consolidato: **2.102.100** (3° trimestre) | **9.344.760** (9 mesi)\n\n| Utile (perdita) da società collegate e joint venture | 12 | 1.118.703 | 7.192.215 | (113.193) | 289.447 | ---\n\n## UTILE PRIMA DEI RISULTATI FINANZIARI E DELLE IMPOSTE SUL REDDITO | Descrizione | Nota | Capogruppo (luglio-settembre) | Capogruppo (gennaio-settembre) | Consolidato (luglio-settembre) | Consolidato (gennaio-settembre) | |-----------------------------------------|------|------------------|------------------|--------------------------|--------------------------|\n| Oneri finanziari | 28 | (749.648) | (1.942.389) | (1.327.579) | (2.417.178) |\n| Proventi finanziari | 28 | 232.713 | 569.667 | 302.856 | 653.877 |\n| Variazioni monetarie e di cambio | 28 | (544.720) | (5.396.236) | (173.025) | (2.053.249) | **UTILE PRIMA DELLE IMPOSTE**:  \n- Capogruppo: **259.850** (Q3) - Consolidato: **1.065.096** (Q3) --- ## IMPOSTE SUL REDDITO | Descrizione | Nota | Capogruppo (luglio-settembre) | Capogruppo (gennaio-settembre) | Consolidato (luglio-settembre) | Consolidato (gennaio-settembre) |\n|--------------------|------|------------------|------------------|--------------------------|--------------------------|\n| Imposte sul reddito | 10 | (43.167) | (94.933) | (89.949) | (165.146) | --- ## REDDITO DA ATTIVITÀ CONTINUATIVE\n\n- Capogruppo: **216.791** (terzo trimestre) | **474.740** (nove mesi) - Consolidato: **218.709** (terzo trimestre) | **487.606** (nove mesi) --- ## ATTIVITÀ CESSATE\n\n- Perdita da attività cessate (Capogruppo): **(141.201)** (T3), **(895.142)** (9M) - Perdita da attività cessate (Consolidato): **(141.201)** (T3), **(905.323)** (9M) ---\n\n## UTILE (PERDITA) DEL PERIODO - Capogruppo: **216.791** (Q3) | **474.740** (9M) - Consolidato: **218.709** (Q3) | **487.606** (9M)\n\n--- ## UTILE NETTO DA ATTIVITÀ CONTINUATIVE ATTRIBUIBILE A: | | Capogruppo | Consolidato | |---------------------|--------|--------------|\n| Parte controllante | 216.791 | 474.740 | | Parte non controllante | - | 12.866 | --- ## PERDITA NETTA DA ATTIVITÀ CESSATE ATTRIBUIBILE A: | | Capogruppo | Consolidato |\n|---------------------|-------------|--------------| | Controllo| (141.201) | (141.201) |\n| Non controllante | (895.142) | (905.323) | --- ## UTILE PER AZIONE DA ATTIVITÀ CONTINUATIVE | Descrizione | Nota | Q3 2020 | 9M 2020 |\n|-----------------------------------------|------|---------|---------| | Media ponderata delle azioni in circolazione - base | 23 | 807.406.368 | 809.583.921 |\n| Utile base per azione | | 0,27 | 0,59 | | Media ponderata delle azioni in circolazione - diluita | 23 | 807.464.700 | 809.642.253 |\n| Utile diluito per azione | | 0,27 | 0,59 | --- ## PERDITE PER AZIONE DA ATTIVITÀ CESSATE | Descrizione | Nota | Q3 2020 | 9M 2020 |\n|-----------------------------------------|------|---------|---------| | Media ponderata delle azioni in circolazione - base | 23 | 807.406.368 | 809.583.921 |\n| Perdita base per azione | | (0,17) | (1,10) | | Media ponderata delle azioni in circolazione - diluita | 23 | 807.464.700 | 809.642.253 | | Perdita diluita per azione | | (0,17) | (1,10) |",
+        "correct_answer":"B",
+        "prediction":"N\/A",
+        "raw_responses":"95.142) | (905.323) | ---"
+    },
+    {
+        "custom_id":"PAPER__3538",
+        "question":"1. Le banche che emettono contratti di deposito a vista possono offrire allocazioni superiori a quelle offerte nei mercati di scambio competitivi. 2. I contratti di deposito a vista possono produrre un equilibrio di corsa agli sportelli bancari che è peggiore per tutti gli agenti rispetto alla negoziazione nei mercati competitivi dei crediti. 3. L'introduzione dell'assicurazione sui depositi da parte del governo può eliminare la vulnerabilità delle banche alle corse agli sportelli senza sacrificare la loro capacità di trasformare le attività. Quali di queste affermazioni sono VERE?",
+        "correct_answer":"B",
+        "prediction":"A",
+        "raw_responses":"A) 1, 2"
+    },
+    {
+        "custom_id":"PAPER__3326",
+        "question":"1. L'approccio consente ai ricercatori di individuare sottopopolazioni rilevanti non sulla base di un piano di pre-analisi, ma piuttosto sui dati stessi, senza invalidare le inferenze derivanti da test multipli. 2. La metodologia consente di ricavare con successo intervalli di confidenza validi per gli effetti del trattamento anche in studi clinici con campioni di dimensioni limitate e molte covariate. 3. I metodi proposti nell'articolo si concentrano esclusivamente sulla stima degli effetti medi del trattamento senza considerare l'eterogeneità tra le sottopopolazioni. \n4. L'articolo non affronta la sfida dell'overfitting che si presenta quando si utilizzano metodi di stima adattivi in contesti con effetti del trattamento eterogenei. 5. Gli effetti causali nel quadro presentato possono essere stimati con precisione solo quando il numero di covariate è molto più grande della dimensione del campione. Quali di queste affermazioni sono VERE?",
+        "correct_answer":"C",
+        "prediction":"C",
+        "raw_responses":"C) 1, 2"
+    },
+    {
+        "custom_id":"BOOKS__5312",
+        "question":"Domanda: in ambienti multitasking senza omogeneità dei compiti, come vengono adeguati i pagamenti degli incentivi quando il valore di una specifica attività aumenta a causa di una maggiore produttività o domanda?",
+        "correct_answer":"C",
+        "prediction":"A",
+        "raw_responses":"A) Gli incentivi per svolgere l'attività più redditizia aument"
+    },
+    {
+        "custom_id":"PAPER__2556",
+        "question":"1. I paesi che non sono riusciti a sostenere un insediamento europeo di grandi dimensioni sono oggi generalmente più ricchi grazie a un migliore sviluppo istituzionale. 2. La presenza di coloni europei nelle colonie non è correlata allo sviluppo di istituzioni che tutelano i diritti di proprietà privata. 3. L'esperienza storica di una regione, in particolare i tassi di mortalità dei coloni europei, è un fattore determinante per il suo attuale quadro istituzionale. \n4. I paesi con una storia di istituzioni estrattive istituite dai colonizzatori europei hanno oggi un reddito pro capite probabilmente inferiore rispetto a quelli con istituzioni coloniali. 5. I tassi di mortalità più elevati tra gli europei in una colonia hanno aumentato la probabilità di estrarre risorse piuttosto che di stabilire comunità coloniali in quella regione. Quali di queste affermazioni sono FALSE?",
+        "correct_answer":"C",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"PAPER__2860",
+        "question":"Quale dei seguenti fattori è considerato ridondante nel modello di valutazione degli asset a cinque fattori, poiché i suoi effetti sono già contemplati da altri fattori?",
+        "correct_answer":"B",
+        "prediction":"E",
+        "raw_responses":"E) Nessuna delle precedenti"
+    },
+    {
+        "custom_id":"FINANCIALS__4058",
+        "question":"Quale categoria di attivo circolante ha registrato il calo più consistente tra il 31 dicembre 2018 e il 31 dicembre 2019? ## TABELLA # RENDICONTO FINANZIARIO CONSOLIDATO **AL 31 DICEMBRE 2019 E 2018**  \n*(Importi espressi in migliaia di lire turche (\"TL\") salvo diversa indicazione.)* | ATTIVITÀ | Note | USD (*) | 31 dicembre 2019 (TL) | 31 dicembre 2018 (TL) |\n|--------|-------|---------|------------------------|------------------------|\n| **Attivo circolante** | | **366.950** | **2.179.759** | **2.448.122** | | Disponibilità liquide e mezzi equivalenti | 4 | 106.914 | 635.091 | 837.838 |\n| Crediti commerciali - verso terzi | 8 | 78.631 | 467.086 | 624.081 | | Crediti commerciali - verso parti correlate | 27 | 42.767 | 254.046 | 296.127 |\n| Altri crediti - verso parti correlate | 27 | 2.330 | 13.843 | 24.678 | | Altri crediti - verso terzi | 9 | 372 | 2.211 | 2.242 |\n| Attività finanziarie derivate | 18 | 54 | 323 | 1.418 | | Magazzino | 10 | 113.178 | 672.302 | 485.190 | | Ratei attivi | 17 | 4.811 | 28.578 | 8.291 |\n| Altre attività circolari | 17 | 17.891 | 106.279 | 168.257 | | **Immobilizzazioni** | | **338.063** | **2.008.162** | **1.740.505** |\n| Investimenti finanziari | 5 | 3.396 | 20.173 | - | | Crediti commerciali - verso terzi | 8 | 21.886 | 130.005 | - | | Attività finanziarie derivate | 18 | 54 | 323 | 1.855 |\n| Partecipazioni valutate con il metodo del patrimonio netto | 6 | 50.982 | 302.846 | 286.658 | | Investimenti immobiliari | 11 | 7.301 | 43.371 | 44.631 |\n| Immobili, impianti e macchinari | 13 | 233.983 | 1.389.903 | 1.328.532 | | Diritti di utilizzo | 12 | 2.492 | 14.804 | - |\n| Attività immateriali - Avviamento | 14 | 1.008 | 5.989 | 5.989 | | Attività immateriali - Altre attività immateriali | 14 | 12.189 | 72.406 | 64.753 |\n| Pagamenti anticipati | 17 | 4.771 | 28.342 | 8.087 | | **TOTALE ATTIVITÀ** | | **705.013** | **4.187.921** | **4.188.627** |",
+        "correct_answer":"A",
+        "prediction":"B",
+        "raw_responses":"B) Crediti commerciali - verso terzi"
+    },
+    {
+        "custom_id":"FINANCIALS__5159",
+        "question":"Qual era il rapporto tra partecipazioni di minoranza e patrimonio netto totale al 31 marzo 2025? ## TABELLA **PROSPETTO CONSOLIDATO SINTETICO DELLE VARIAZIONI DEL PATRIMONIO NETTO PER IL TRIMESTRE CHIUSO AL 31 MARZO** (in migliaia di TL)\n\n| | Capitale emesso | Adeguamento del capitale all'inflazione | Azioni proprie (-) | Sovrapprezzo\/sottoprezzo di emissione | Aggregazioni aziendali sotto controllo comune | OCI accumulato (non riclassificato a conto economico) | OCI accumulato (riclassificato a conto economico) | Riserve vincolate stanziate dagli utili | Utili portati a nuovo | Utile\/(perdita) netto del periodo | Interessi di minoranza | Patrimonio netto totale |\n|---|---------------|--------------------------------|----------------------|-------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------|-----------------------------------------------|-------------------|---------------------------------|--------------------------|-------------|\n| **Saldo al 1° gennaio 2024** | 220.000 | 5.045.977 | (491.497) | (10.288.891) | 4.676.918 | (78.796) | 30.415 | 3.770.952 | 31.948.971 | 31.948.971 | 83.601 | 60.489.601 |\n| Trasferimenti | - | - | - | - | - | - | - | 652.456 | (652.456) | - | - | - | | Totale reddito complessivo | - | - | - | - | - | (64.783) | 30.080 | - | - | 4.135.915 | 25.053 | 4.101.212 | | **Saldo al 31 marzo 2024** | 220.000 | 5.045.977 | (491.497) | (10.288.891) | 4.676.918 | (143.579) | 60.495 | 4.423.408 | 35.432.430 | 35.432.430 | 108.654 | 65.133.914 |\n| **Saldo al 1° gennaio 2025** | 220.000 | 5.045.977 | (491.497) | (10.288.891) | 5.171.732 | (346.657) | 375.440 | 4.673.202 | 43.631.666 | 3.856.256 | 860.212 | 61.347.351 |\n| Trasferimenti | - | - | - | - | - | - | - | 818.900 | 2.421.381 | (3.240.281) | - | - |\n| Totale reddito complessivo | - | - | - | - | - | (22.618) | 51.765 | - | - | 570.947 | (5.850) | 594.244 | | Dividendi pagati | - | - | - | - | - | - | - | - | (2.421.381) | - | - | (2.421.381) | | **Saldo al 31 marzo 2025** | 220.000 | 5.045.977 | (491.497) | (10.288.891) | 5.171.732 | (369.275) | 427.205 | 5.492.102 | 44.632.613 | 570.947 | 854.362 | 62.294.275 |",
+        "correct_answer":"A",
+        "prediction":"B",
+        "raw_responses":"B) 0,854%"
+    },
+    {
+        "custom_id":"FINANCIALS__4984",
+        "question":"Identifica la variazione dell'utile netto del periodo compreso tra il 1° gennaio e il 30 giugno per il 2024 e il 2025.\n\n## TABELLA **PROSPETTO CONSOLIDATO SINTETICO DELLE VARIAZIONI DEL PATRIMONIO NETTO PER IL PERIODO INTERMEDIO CHIUSO AL 1° GENNAIO - 30 GIUGNO 2025 E 2024** (Importi espressi in migliaia di TRY)\n\n| | Capitale sociale | Differenze di adeguamento del capitale sociale | Altre riserve | Azioni proprie | Rivalutazione dei piani a benefici definiti e perdite di valutazione | Fondo di rivalutazione di immobili, impianti e macchinari | Utili su attività finanziarie al fair value rilevati attraverso il conto economico complessivo | Differenze di conversione valutaria | Riserve vincolate | Dividendi anticipati | Utili portati a nuovo | Utile netto del periodo | Attribuibile agli azionisti della capogruppo | Interessi di minoranza | Patrimonio netto totale |\n|---|--------------|-------------------------------------|----------------|----------------|---------------------------------------------------------|-------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------|----------------------|-----------------------|------------------|--------------------------|------------------------------------------|---------------------------|--------------|\n| **Saldi al 1° gennaio 2024** | 181.054 | 3.949.847 | 1.670.885 | (1.005.231) | (2.766.887) | 3.100.838 | 1.090.079 | 516.205 | - | - | 39.075.183 | 14.857.236 | 60.684.179 | 387.138 | 61.071.317 | | Trasferimenti | - | - | 421.770 | - | - | (55.824) | - | - | - | - | 14.506.290 | (14.872.236) | - | - | - | | Operazioni con azionisti di minoranza | - | - | - | - | - | - | - | - | - | - | 57.467 | - | 57.467 | (39.529) | (39.529) | | Acquisizione di società controllata | - | - | - | - | - | - | - | - | - | - | - | - | - | 57.467 | 57.467 |\n| Dividendi pagati | - | - | (73.163) | - | - | - | - | - | - | - | (1.666.858) | - | (1.740.021) | - | (1.740.021) |\n| **Totale reddito complessivo** | - | - | - | - | - | 13.381 | 79.147 | (257.680) | - | - | - | 2.633.760 | 2.468.608 | 42.996 | 2.511.604 | | **Saldi al 30 giugno 2024** | 181.054 | 3.949.847 | 2.019.492 | (1.005.231) | (2.766.887) | 3.068.395 | 1.169.226 | 258.525 | - | - | 51.977.932 | 2.633.760 | 66.823.233 | 390.609 | 61.806.842 |\n| **Saldi al 1° gennaio 2025** | 181.054 | 3.949.847 | 2.019.970 | (1.005.231) | (3.351.934) | 2.769.014 | 2.485.721 | - | - | (602.886) | 53.023.543 | 7.396.832 | 66.865.030 | 435.096 | 67.300.126 |\n| Trasferimenti | - | - | 32.647 | - | - | (54.245) | - | - | 218.510 | 602.886 | 6.597.034 | (7.396.832) | - | - | - |\n| Dividendi pagati | - | - | (90.034) | - | - | - | - | - | - | - | (1.175.474) | - | (1.265.508) | - | (1.265.508) |\n| **Totale reddito complessivo** | - | - | - | - | - | 13.101 | - | (106.035) | - | - | - | 1.321.147 | 1.228.213 | 146.209 | 1.374.422 |\n| **Saldi al 30 giugno 2025** | 181.054 | 3.949.847 | 1.961.683 | (1.005.231) | (3.351.934) | 2.727.870 | 2.379.686 | - | 218.510 | - | 58.445.103 | 1.321.147 | 66.827.735 | 581.305 | 67.409.040 |",
+        "correct_answer":"D",
+        "prediction":"A",
+        "raw_responses":"La risposta è A) Diminuzione di 2.633.76"
+    },
+    {
+        "custom_id":"PAPER__2470",
+        "question":"1. L'emissione di nuove azioni è solitamente sinonimo di cattive notizie per il valore di un'azienda, poiché indica che la società potrebbe non essere in grado di intraprendere investimenti di valore senza emettere azioni. 2. La preferenza per il debito rispetto al capitale proprio nel finanziamento sorge quando i manager agiscono nell'interesse degli azionisti esistenti. 3. Le aziende con un margine finanziario sostanziale sono meno propense a rinunciare a opportunità di investimento con NPV positivo rispetto a quelle con un margine ridotto. Quali di queste affermazioni sono VERE?",
+        "correct_answer":"D",
+        "prediction":"B",
+        "raw_responses":"B) 2, 3"
+    },
+    {
+        "custom_id":"PAPER__2924",
+        "question":"Quale affermazione descrive accuratamente i principali risultati relativi ai fattori di rischio comuni nei rendimenti di azioni, obbligazioni e opzioni?",
+        "correct_answer":"B",
+        "prediction":"B",
+        "raw_responses":"B) Il primo fattore latente PCA regressivo funge da fattore"
+    }
+]
