@@ -58,7 +58,8 @@ To successfully run the notebooks and reproduce the results, please follow these
     _How to configure them:_
     - **On Google Colab:** We strongly recommend storing these securely in the Colab **"Secrets"** tab. Alternatively, the notebooks will prompt you to enter them manually during execution.
     - **Locally:** If you run the notebooks on your local machine, you can export them as environment variables (e.g., using a `.env` file) or simply paste them into the standard input prompt when the authentication cells are executed.
-      (\__Note: you should name the tokens respectively `TOKEN_HF` and `WANDB_API_KEY`, as our setup cells explicitly fetch them using these exact variable names_.)
+
+      (\_Note: you should name the tokens respectively `TOKEN_HF` and `WANDB_API_KEY`, as our setup cells explicitly fetch them using these exact variable names\_.)
 
 2.  **Google Drive & Data Paths Setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
     - **Option A (Recreate structure):** You can create the same folder structure in your Google Drive and upload the required files there. The notebooks expect the following subdirectories inside the `GLOBAL_PATH`:
