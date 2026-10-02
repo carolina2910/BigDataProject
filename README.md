@@ -52,12 +52,13 @@ _(Note: The notebooks include cells to automatically install the required depend
 To successfully run the notebooks and reproduce the results, please follow these setup steps:
 
 1.  **Tokens and API Keys:** The project interacts with external services to download models and track experiments. You will need to configure the following credentials:
-    - **Hugging Face Token (`HF_TOKEN`):** Required to authenticate and download the models (e.g., Llama-3) and datasets.
-    - **Weights & Biases API Key:** Required to authenticate with W&B for logging runs and tracking graphs with Weave.
+    - **Hugging Face Token (`TOKEN_HF`):** Required to authenticate and download the models (e.g., Llama-3) and datasets.
+    - **Weights & Biases API Key (`WANDB_API_KEY`):** Required to authenticate with W&B for logging runs and tracking graphs with Weave.
 
     _How to configure them:_
-    - **On Google Colab:** We strongly recommend storing these securely in the Colab **"Secrets"** tab (the key icon on the left sidebar). You can name them `HF_TOKEN` and `WANDB_API_KEY`. Alternatively, the notebooks will prompt you to enter them manually during execution.
+    - **On Google Colab:** We strongly recommend storing these securely in the Colab **"Secrets"** tab. Alternatively, the notebooks will prompt you to enter them manually during execution.
     - **Locally:** If you run the notebooks on your local machine, you can export them as environment variables (e.g., using a `.env` file) or simply paste them into the standard input prompt when the authentication cells are executed.
+      (\__Note: you should name the tokens respectively `TOKEN_HF` and `WANDB_API_KEY`, as our setup cells explicitly fetch them using these exact variable names_.)
 
 2.  **Google Drive & Data Paths Setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
     - **Option A (Recreate structure):** You can create the same folder structure in your Google Drive and upload the required files there. The notebooks expect the following subdirectories inside the `GLOBAL_PATH`:
