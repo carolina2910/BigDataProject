@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the code and notebooks for the project "Prometeia Financial Benchmark," which focuses on evaluating and benchmarking Large Language Models (LLMs) specifically within the financial domain. The project explores various techniques and specific prompt engineering approaches, to assess the capabilities of models on financial datasets.
+This repository contains the notebooks and the data for the project "Prometeia Financial Benchmark," which focuses on evaluating and benchmarking Large Language Models (LLMs) specifically within the financial domain. The project explores various techniques and specific prompt engineering approaches, to assess the capabilities of models on financial datasets.
 
 ## Project and Data Description
 
@@ -15,7 +15,7 @@ The project utilizes datasets containing financial domain questions with standar
 - `sample_data_ITA.tsv`: A sample set of Italian multiple-choice questions used for preliminary testing, analysis, and prompt construction.
 - `validation_set_IT.tsv`: The main validation set used to evaluate the final accuracy and reasoning capabilities of the models.
 
-The task requires the models (such as `Mistral-7B-Instruct` and `Llama-3.1-8B-Instruct`) to act as experts in finance and macroeconomics, ultimately selecting only the correct letter corresponding to the right answer.
+The task requires the models (in our case `Mistral-7B-Instruct` and `Llama-3.1-8B-Instruct`) to act as experts in finance and macroeconomics, ultimately selecting only the correct letter corresponding to the right answer.
 
 ## Repository Structure
 
@@ -51,19 +51,35 @@ _(Note: The notebooks include cells to automatically install the required depend
 
 To successfully run the notebooks and reproduce the results, please follow these setup steps:
 
-1.  **Hugging Face Token:** You will need a Hugging Face account and an access token to download the models and datasets. When prompted by the notebook (or inside the specific configuration cells), insert your `HF_TOKEN`.
-2.  **Weights & Biases (W&B) API Key:** We use `weave` for tracking experiments. You will need a W&B account. When running the cells, authenticate by providing your W&B API key.
-3.  **Google Drive & Data Paths Setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
+1.  **Tokens and API Keys:** The project interacts with external services to download models and track experiments. You will need to configure the following credentials:
+    - **Hugging Face Token (`HF_TOKEN`):** Required to authenticate and download the models (e.g., Llama-3) and datasets.
+    - **Weights & Biases API Key:** Required to authenticate with W&B for logging runs and tracking graphs with Weave.
+
+    _How to configure them:_
+    - **On Google Colab:** We strongly recommend storing these securely in the Colab **"Secrets"** tab (the key icon on the left sidebar). You can name them `HF_TOKEN` and `WANDB_API_KEY`. Alternatively, the notebooks will prompt you to enter them manually during execution.
+    - **Locally:** If you run the notebooks on your local machine, you can export them as environment variables (e.g., using a `.env` file) or simply paste them into the standard input prompt when the authentication cells are executed.
+
+2.  **Google Drive & Data Paths Setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
     - **Option A (Recreate structure):** You can create the same folder structure in your Google Drive and upload the required files there. The notebooks expect the following subdirectories inside the `GLOBAL_PATH`:
       - `/data`: For the datasets (e.g., you should place data in `/data/subtask_1/sample_data_ITA.tsv` and `validation_set_IT.tsv`).
       - `/results`: Where output predictions and JSON files will be saved.
       - `/models_cache`: For storing cached language models.
     - **Option B (Customize paths):** If you prefer to use a different Google Drive folder, or if you run the notebooks locally, simply find the setup cell in the notebooks where `GLOBAL_PATH` is defined and update the string to point to your actual working directory. Additionally, if you wish to load data or save results and models in completely separate locations outside the main project folder, you can directly modify the individual path variables (`DATA_PATH`, `RESULTS_PATH`, `MODELS_CACHE`) to suit your specific needs and preferences.
-4.  **Execution Order:** Run the setup cells first to install the dependencies, mount Google Drive, and log in to HF/W&B before executing the model inference or evaluation cells.
+3.  **Execution Order:** Run the setup cells first to install the dependencies, mount Google Drive, and log in to HF/W&B before executing the model inference or evaluation cells.
 
-## Results Summary
+## Experiment Tracking with Weights & Biases (W&B)
 
-The experiments conducted in these notebooks demonstrate the models' capabilities on the Prometeia Financial Benchmark. The use of advanced prompting and retrieval strategies ("Generate & Read") typically yields improved factual accuracy and reasoning on domain-specific financial tasks compared to the baseline models. _(Note: You can expand this section with specific metrics or conclusions from your final runs)._
+Throughout the project, we rely on **Weights & Biases (W&B)** to maintain rigorous observability of our experiments. We use W&B to log runs, track evaluation metrics across different prompting strategies, and keep a structured record of our predictions and results.
+
+Additionally, in the `Bonafe.ipynb` notebook, we used **Weave** (a specialized W&B toolkit) specifically to trace LLM calls and monitor Agentic Graphs, to track the execution paths and node transitions within our dynamic LangGraph implementation.
+
+## Results Summary & Conclusions
+
+The experiments conducted highlight significant differences between models and the impact of advanced strategies on the Prometeia Financial Benchmark:
+
+- **Baseline & Prompting (`shared.ipynb`):** Both Llama-3-8B and Mistral-7B demonstrate a baseline accuracy between 30% and 50%. While standard Few-Shot strategies struggle with complex questions, Chain-of-Thought (CoT) prompting proved to be a major performance booster for Llama-3, pushing accuracy up to 65% on Easy/Medium Financial tasks.
+- **Generate & Read (`Generate&Read.ipynb`):** Implementing a two-step generation and reasoning approach yielded strong results, achieving around **52.00% accuracy**. Interestingly, hyper-specialized Adaptive CoT prompts caused a slight performance drop due to instruction overfitting.
+- **Agentic RAG & Robustness (`Bonafe.ipynb`):** We developed a dynamic state-machine RAG and stress-tested it. Llama-3 demonstrated impressive _semantic resilience_ (only a 1% drop in accuracy when contradictory contexts were injected). However, the model showed vulnerability to positional biases (changing correct answers based on A-E placement) and distracting financial noise, which triggered reasoning errors and a 6% drop in overall performance.
 
 ## References & Acknowledgements
 
