@@ -1,14 +1,14 @@
-# Prometeia Financial Benchmark - Benchmarking Language Models in the Financial Domain
+# Prometeia Financial Benchmark - Benchmarking language models in the financial domain
 
 ## Overview
 
 This repository contains the notebooks and the data for the project "Prometeia Financial Benchmark," which focuses on evaluating and benchmarking Large Language Models (LLMs) specifically within the financial domain. The project explores various techniques and specific prompt engineering approaches, to assess the capabilities of models on financial datasets.
 
-## Project and Data Description
+## Project and data description
 
 The goal of this project is to tackle **Subtask 1 of the Prometeia Financial Benchmark**, which consists of evaluating Large Language Models (LLMs) on multiple-choice questions concerning finance and macroeconomics in Italian.
 
-### The Dataset
+### The dataset
 
 The project utilizes datasets containing financial domain questions with standard multiple choices. Specifically:
 
@@ -17,22 +17,22 @@ The project utilizes datasets containing financial domain questions with standar
 
 The task requires the models (in our case `Mistral-7B-Instruct` and `Llama-3.1-8B-Instruct`) to act as experts in finance and macroeconomics, ultimately selecting only the correct letter corresponding to the right answer.
 
-## Repository Structure
+## Repository structure
 
 The project is divided into three main Jupyter Notebooks, each implementing different strategies to solve the task:
 
 - **`shared.ipynb`**: Serves as the core baseline evaluation notebook. It contains the fundamental setup for executing standard and advanced zero-shot or few-shot prompts to establish the initial capabilities of the LLMs on the financial Italian task.
-- **`Generate&Read.ipynb`**: Implements an advanced **"Generate & Read" strategy**.
+- **`Generate&Read.ipynb`**: Implements an advanced **"Generate and Read" strategy**.
 - **`Bonafe.ipynb`**: Focuses on an advanced **Agentic RAG framework** (built with LangGraph)
 
-## Requirements and Environment
+## Requirements and environment
 
 The notebooks were originally developed and executed in **Google Colab**. For the best reproducibility and to avoid environment inconsistencies, we recommend running these notebooks in Colab.
 
 - **Compute:** A GPU is highly recommended (e.g., NVIDIA T4, available in the free tier of Colab).
 - **Python Version:** Python 3.12 (as provided by default in recent Colab environments).
 
-### Main Python Packages
+### Main python packages
 
 The following main libraries are required (versions reflect the Colab environment at the time of execution):
 
@@ -47,43 +47,43 @@ The following main libraries are required (versions reflect the Colab environmen
 
 _(Note: The notebooks include cells to automatically install the required dependencies using `pip`.)_
 
-## Reproducibility & Setup Instructions
+## Reproducibility and setup instructions
 
 To successfully run the notebooks and reproduce the results, please follow these setup steps:
 
-1.  **Tokens and API Keys:** The project interacts with external services to download models and track experiments. You will need to configure the following credentials:
-    - **Hugging Face Token (`TOKEN_HF`):** Required to authenticate and download the models (e.g., Llama-3) and datasets.
-    - **Weights & Biases API Key (`WANDB_API_KEY`):** Required to authenticate with W&B for logging runs and tracking graphs with Weave.
+1.  **Tokens and API keys:** The project interacts with external services to download models and track experiments. You will need to configure the following credentials:
+    - **Hugging Face token (`TOKEN_HF`):** Required to authenticate and download the models (e.g., Llama-3) and datasets.
+    - **Weights & Biases API key (`WANDB_API_KEY`):** Required to authenticate with W&B for logging runs and tracking graphs with Weave.
 
     _How to configure them:_
     - **On Google Colab:** We strongly recommend storing these securely in the Colab **"Secrets"** tab. Alternatively, the notebooks will prompt you to enter them manually during execution.
     - **Locally:** If you run the notebooks on your local machine, you can export them as environment variables (e.g., using a `.env` file) or simply paste them into the standard input prompt when the authentication cells are executed.
 
-    (_Note: you should name the tokens respectively `TOKEN_HF` and `WANDB_API_KEY`, as our setup cells explicitly fetch them using these exact variable names._)
+    _(Note: you should name the tokens respectively `TOKEN_HF` and `WANDB_API_KEY`, as our setup cells explicitly fetch them using these exact variable names.)_
 
-2.  **Google Drive & Data Paths Setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
-    - **Option A (Recreate structure):** You can create the same folder structure in your Google Drive and upload the required files there. The notebooks expect the following subdirectories inside the `GLOBAL_PATH`:
+2.  **Google Drive and data paths setup:** The notebooks are designed to interact with Google Drive for loading datasets and saving results/models. By default, the notebooks mount Google Drive at `/content/drive` and use a specific root directory defined by the `GLOBAL_PATH` variable (e.g., `GLOBAL_PATH = "/content/drive/MyDrive/Università/BigData/Project"`).
+    - **Option A (recreate structure):** You can create the same folder structure in your Google Drive and upload the required files there. The notebooks expect the following subdirectories inside the `GLOBAL_PATH`:
       - `/data`: For the datasets (e.g., you should place data in `/data/subtask_1/sample_data_ITA.tsv` and `validation_set_IT.tsv`).
       - `/results`: Where output predictions and JSON files will be saved.
       - `/models_cache`: For storing cached language models.
-    - **Option B (Customize paths):** If you prefer to use a different Google Drive folder, or if you run the notebooks locally, simply find the setup cell in the notebooks where `GLOBAL_PATH` is defined and update the string to point to your actual working directory. Additionally, if you wish to load data or save results and models in completely separate locations outside the main project folder, you can directly modify the individual path variables (`DATA_PATH`, `RESULTS_PATH`, `MODELS_CACHE`) to suit your specific needs and preferences.
+    - **Option B (customize paths):** If you prefer to use a different Google Drive folder, or if you run the notebooks locally, simply find the setup cell in the notebooks where `GLOBAL_PATH` is defined and update the string to point to your actual working directory. Additionally, if you wish to load data or save results and models in completely separate locations outside the main project folder, you can directly modify the individual path variables (`DATA_PATH`, `RESULTS_PATH`, `MODELS_CACHE`) to suit your specific needs and preferences.
 3.  **Execution Order:** Run the setup cells first to install the dependencies, mount Google Drive, and log in to HF/W&B before executing the model inference or evaluation cells.
 
-## Experiment Tracking with Weights & Biases (W&B)
+## Experiment tracking with Weights & Biases (W&B)
 
 Throughout the project, we rely on **Weights & Biases (W&B)** to maintain rigorous observability of our experiments. We use W&B to log runs, track evaluation metrics across different prompting strategies, and keep a structured record of our predictions and results.
 
 Additionally, in the `Bonafe.ipynb` notebook, we used **Weave** (a specialized W&B toolkit) specifically to trace LLM calls and monitor Agentic Graphs, to track the execution paths and node transitions within our dynamic LangGraph implementation.
 
-## Results Summary & Conclusions
+## Results and conclusions
 
 The experiments conducted highlight significant differences between models and the impact of advanced strategies on the Prometeia Financial Benchmark:
 
-- **Baseline & Prompting (`shared.ipynb`):** Both Llama-3-8B and Mistral-7B demonstrate a baseline accuracy between 30% and 50%. While standard Few-Shot strategies struggle with complex questions, Chain-of-Thought (CoT) prompting proved to be a major performance booster for Llama-3, pushing accuracy up to 65% on Easy/Medium Financial tasks.
-- **Generate & Read (`Generate&Read.ipynb`):** Implementing a two-step generation and reasoning approach yielded strong results, achieving around **52.00% accuracy**. Interestingly, hyper-specialized Adaptive CoT prompts caused a slight performance drop due to instruction overfitting.
-- **Agentic RAG & Robustness (`Bonafe.ipynb`):** We developed a dynamic state-machine RAG and stress-tested it. Llama-3 demonstrated impressive _semantic resilience_ (only a 1% drop in accuracy when contradictory contexts were injected). However, the model showed vulnerability to positional biases (changing correct answers based on A-E placement) and distracting financial noise, which triggered reasoning errors and a 6% drop in overall performance.
+- **Baseline and prompting (`shared.ipynb`):** Both Llama-3-8B and Mistral-7B demonstrate a baseline accuracy between 30% and 50%. While standard Few-Shot strategies struggle with complex questions, Chain-of-Thought (CoT) prompting proved to be a major performance booster for Llama-3, pushing accuracy up to 65% on Easy/Medium Financial tasks.
+- **Generate and read (`Generate&Read.ipynb`):** Implementing a two-step generation and reasoning approach yielded strong results, achieving around **52.00% accuracy**. Interestingly, hyper-specialized Adaptive CoT prompts caused a slight performance drop due to instruction overfitting.
+- **Agentic RAG and robustness (`Bonafe.ipynb`):** We developed a dynamic state-machine RAG and stress-tested it. Llama-3 demonstrated impressive _semantic resilience_ (only a 1% drop in accuracy when contradictory contexts were injected). However, the model showed vulnerability to positional biases (changing correct answers based on A-E placement) and distracting financial noise, which triggered reasoning errors and a 6% drop in overall performance.
 
-## References & Acknowledgements
+## References and acknowledgements
 
 This project was developed for the Big Data and Text Mining course at Alma Mater Studiorum - Università di Bologna.
 
