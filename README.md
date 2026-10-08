@@ -73,6 +73,10 @@ To successfully run the notebooks and reproduce the results, please follow these
 
 Throughout the project, we rely on **Weights & Biases (W&B)** to maintain rigorous observability of our experiments. We use W&B to log runs, track evaluation metrics across different prompting strategies, and keep a structured record of our predictions and results.
 
+To ensure a centralized, transparent, and unified analysis of our experiments, we created a comprehensive **W&B Report** containing all the necessary evaluation tables, confusion matrices, and performance metrics. This provides a single **"common interface"** for analysis, ensuring that the results are consistently accessible to anyone, regardless of their individual W&B workspace views or configurations.
+
+**[View the Prometeia Benchmark Experimental Dashboard on W&B](https://forge.coreweave.com/wandb/BigDataProject)**
+
 Additionally, in the `Bonafe.ipynb` notebook, we used **Weave** (a specialized W&B toolkit) specifically to trace LLM calls and monitor Agentic Graphs, to track the execution paths and node transitions within our dynamic LangGraph implementation.
 
 ## Results and conclusions
@@ -81,12 +85,31 @@ The experiments conducted highlight significant differences between models and t
 
 - **Baseline and prompting (`shared.ipynb`):** Both Llama-3-8B and Mistral-7B demonstrate a baseline accuracy between 30% and 50%. While standard Few-Shot strategies struggle with complex questions, Chain-of-Thought (CoT) prompting proved to be a major performance booster for Llama-3, pushing accuracy up to 65% on Easy/Medium Financial tasks.
 - **Generate and read (`Generate&Read.ipynb`):** Implementing a two-step generation and reasoning approach yielded strong results, achieving around **52.00% accuracy**. Interestingly, hyper-specialized Adaptive CoT prompts caused a slight performance drop due to instruction overfitting.
-- **Agentic RAG and robustness (`Bonafe.ipynb`):** We developed a dynamic state-machine RAG and stress-tested it. Llama-3 demonstrated impressive _semantic resilience_ (only a 1% drop in accuracy when contradictory contexts were injected). However, the model showed vulnerability to positional biases (changing correct answers based on A-E placement) and distracting financial noise, which triggered reasoning errors and a 6% drop in overall performance.
+- **Agentic RAG (`Bonafe.ipynb`):** We developed a dynamic state-machine RAG and stress-tested it. Llama-3 demonstrated impressive _semantic resilience_ (only a 1% drop in accuracy when contradictory contexts were injected). However, the model showed vulnerability to positional biases (changing correct answers based on A-E placement) and distracting financial noise, which triggered reasoning errors and a 6% drop in overall performance.
 
 ## References and acknowledgements
 
-This project was developed for the Big Data and Text Mining course at Alma Mater Studiorum - Università di Bologna.
+This project was developed for the Big Data and Text Mining course at Alma Mater Studiorum - University of Bologna.
 
-This project builds on a challenge designed by Prometeia. For full background and details, check out the official article:
+This project builds upon the following challenge, models, methodologies, and tools:
 
-- [Prometeia Financial Benchmark - Benchmarking Language Models in the Financial Domain](https://www.prometeia.com/it/about-us/insights/article/prometeia-financial-benchmark-benchmarking-language-models-in-the-financial-domain-26892170)
+**Challenge and Dataset**
+
+- [Prometeia Financial Benchmark - Benchmarking Language Models in the Financial Domain](https://www.prometeia.com/it/about-us/insights/article/prometeia-financial-benchmark-benchmarking-language-models-in-the-financial-domain-26892170) (Prometeia, 2026)
+
+**Models**
+
+- Jiang, A. Q., et al. (2023). [Mistral 7B](https://arxiv.org/abs/2310.06825). _arXiv preprint arXiv:2310.06825_.
+- Grattafiori, A., et al. (2024). [The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783). _arXiv preprint arXiv:2407.21783_.
+
+**Methodologies (Prompting & RAG)**
+
+- Wei, J., et al. (2022). Chain-of-thought prompting elicits reasoning in large language models. _NeurIPS_.
+- Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive nlp tasks. _NeurIPS_.
+- Zhou, Y., et al. (2022). [Large language models are human-level prompt engineers](https://arxiv.org/abs/2211.01910). _arXiv preprint arXiv:2211.01910_.
+
+**Frameworks and Tools**
+
+- [LangGraph: Build Resilient Language Agents as Graphs](https://github.com/langchain-ai/langgraph) (LangChain, 2024)
+- [DuckDuckGo Search API](https://duckduckgo.com/) (2026)
+- [Weave: A system for tracking machine learning artifacts](https://wandb.github.io/weave/) (Weights & Biases, 2024)
