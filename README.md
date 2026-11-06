@@ -21,7 +21,7 @@ The task requires the models (in our case `Mistral-7B-Instruct` and `Llama-3.1-8
 
 The project is divided into three main Jupyter Notebooks, each implementing different strategies to solve the task:
 
-- **`shared.ipynb`**: Serves as the core baseline evaluation notebook. It contains the fundamental setup for executing standard and advanced zero-shot or few-shot prompts to establish the initial capabilities of the LLMs on the financial Italian task.
+- **`shared.ipynb`**: Serves as the core baseline evaluation notebook. It contains the fundamental setup for executing standard zero-shot, few-shot, and Chain-of-Thought (CoT) prompts, the Automatic Prompt Optimization (APO) loop, unified combined pipelines, and an **exploratory open-ended semantic similarity study** using sentence embeddings.
 - **`Generate&Read.ipynb`**: Implements an advanced **"Generate and Read" strategy**.
 - **`Agentic_RAG.ipynb`**: Focuses on an advanced **Agentic RAG framework** (built with LangGraph)
 
@@ -95,6 +95,7 @@ The experiments conducted highlight significant differences between models and t
 - **Baseline, Prompting, and Combined Pipelines (`shared.ipynb`):** Both Llama-3.1-8B (`44.60%` Zero-Shot) and Mistral-7B (`38.80%` Zero-Shot) show a solid baseline. While naive Random Few-Shot degrades accuracy (`39.60%` Llama, `24.60%` Mistral), Chain-of-Thought (CoT) prompting acts as a major performance booster for Llama-3.1, reaching **48.60% accuracy** (`0.400` F1-Macro, `2.0%` Fail Ratio). Combining APO, Category-Matched Manual Examples, and Constrained CoT in a unified pipeline achieves **46.40% accuracy** (`0.396` F1-Macro), whereas pairing APO and CoT with long sampled examples causes severe context overload (**30.80% accuracy**, `18.2%` Fail Ratio).
 - **Generate and Read (`Generate&Read.ipynb`):** Implementing a two-step knowledge generation and reasoning approach yielded the **state-of-the-art result** of our benchmark, achieving **54.00% accuracy** (`0.434` F1-Macro) with Llama-3.1-8B and **47.00% accuracy** (`0.377` F1-Macro) with Mistral-7B, with a **0.0% Fail Ratio** on both models. Interestingly, hyper-specialized Adaptive CoT prompts (`ACoT`) caused a slight performance drop (**52.00% accuracy**) due to instruction overfitting.
 - **Agentic RAG (`Agentic_RAG.ipynb`):** We developed a dynamic LangGraph state-machine RAG (**42.00% accuracy** on Llama-3.1, **40.80%** on Mistral-7B) and stress-tested it across four adversarial perturbations. Llama-3.1 demonstrated strong resilience to context truncation (`49.00%`, `+7.0%`) and contradiction injection (`48.00%`, `+6.0%`), experiencing only a minor `-2.0%` drop (`40.00%`) when distracting financial noise was injected, while option shuffling revealed a `33.00%` strictly robust intersection.
+- **Exploratory Open-Ended Generation (`shared.ipynb`):** Benchmarking models on free-form generation without candidate choices (evaluated via `all-MiniLM-L6-v2` dense cosine similarity under a 15-word constraint) eliminates positional shortcuts. While both models maintain solid context anchoring to the question (`0.731` Mistral, `0.686` Llama), generating factual answers autonomously proves significantly more demanding than option recognition, with Llama-3.1-8B achieving higher semantic proximity to ground truth (`0.359` vs. `0.344`) than Mistral-7B.
 
 ## References and acknowledgements
 
