@@ -42,6 +42,8 @@ The following main libraries are required (versions reflect the Colab environmen
 - `evaluate` (>= 0.4.6)
 - `bitsandbytes` (>= 0.49.2) - _for model quantization_
 - `faiss-cpu` (>= 1.14.2) - _for vector search/retrieval_
+- `sentence-transformers` - _for semantic text embeddings_
+- `tabulate` - _for formatting summary tables_
 - `weave` (>= 0.52.41) - _for experiment tracking with Weights & Biases_
 - `torch` (compatible with CUDA 12)
 
